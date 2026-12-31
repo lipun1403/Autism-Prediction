@@ -129,8 +129,8 @@ autism-predictor/
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/lipun1403/](https://github.com/lipun1403/)<Autism-Prediction>.git
-cd <Autism-Prediction>
+git clone https://github.com/lipun1403/Autism-Prediction.git
+cd Autism-Prediction
 ```
 
 ### 2. Set Up a Virtual Environment & Install Dependencies
